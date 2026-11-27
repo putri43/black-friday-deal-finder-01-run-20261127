@@ -19,7 +19,7 @@ strip 4 cross-store gap · strip ringkasan ($10.886 saving, avg 36,7%, 18 all-ti
 P(top 20 | masuk heat 80) ~15–20%; P(hadiah) keseluruhan ~8–12%, hadiah $7–10
 (paling mungkin 11–20), EV ~$0,70–1,20. Upside: review top 10 mendiskualifikasi
 pesaing ber-deal invented — deal kami terverifikasi bernama (bukan tesis utama).
-## Verifikasi nama produk sebelum build (28 Nov ~01:05 WITA, dicek ke sumber bernama)
+## Verifikasi nama produk sebelum build (28 Nov ~00:25 WITA, dicek ke sumber bernama)
 - "MacBook Neo 256GB/512GB" TERNYATA NYATA (produk Apple 2026): 9to5Toys menulis
   "MacBook Neo 256GB $599 (Reg. $699)" dan "512GB $699 (Reg. $799)" — KEEP keduanya.
 - "Amazon Echo Time" NYATA: 9to5Toys main event 27 Nov, "NEW Amazon Echo Time

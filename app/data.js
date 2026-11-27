@@ -1,13 +1,13 @@
 // Deal data only: 41 real Black Friday offers (36 products), each read from the
 // named store or a deals source naming the store. 19 v1 deals checked 27 Nov 2026,
-// 14:30 WITA; 2 v1 prices updated and 20 new deals checked 28 Nov 2026, ~01:00 WITA.
+// 14:30 WITA; 2 v1 prices updated and 20 new deals checked 28 Nov 2026, ~00:30 WITA.
 // Prices move hourly on Black Friday — the site says so, and tells shoppers to
 // confirm at checkout. Discount % is computed from sale vs was; never invented.
 // verdict: TRUE LOW = record / all-time low with evidence; STRONG = big cut, not a
 // record low; TODAY ONLY = a one-day, in-store offer.
 // flag INFLATED WAS = the "was" price is an inflated / comparison value, not the
 // street price — the evidence is in flagWhy, and the audit score penalises it.
-export const CHECKED = "28 Nov 2026, 01:00 WITA";
+export const CHECKED = "28 Nov 2026, 00:30 WITA";
 export const DEAL_COUNT = 41;
 
 export const DEALS = [

@@ -1,5 +1,5 @@
 # DOSSIER — black-friday-deal-finder-01 v2 (BUILD ONLY, belum bundle/submit)
-Dibangun 28 Nov 2026 ~01:05–01:35 WITA. Repo: https://github.com/putri43/black-friday-deal-finder-01-run-20261127
+Dibangun 28 Nov 2026 ~00:24–00:28 WITA. Repo: https://github.com/putri43/black-friday-deal-finder-01-run-20261127
 Commit v2: (lihat `git log` — judul "DealScope v2: 41 verified deals, audit scores, fake-sale audit, cross-store gaps").
 Repo PUBLIC, dibuat 2026-11-27T06:51:34Z — SETELAH kompetisi buka (00:42Z). Homepage = halaman
 bounty, topic `makefun`. v1: submission 01a21dcd-13ba-755c-853d-f811d49fabf2, commit b7301e3.
@@ -31,7 +31,7 @@ gambar, tanpa network request. `index.html` (shell) / `style.css` (tampilan) / `
   baru: Gaming (Switch 2 bundle).
 
 ## Deal terverifikasi (harga, toko, sumber; 19 deal v1 dicek 27 Nov 2026 14:30 WITA, 2 update
-## harga + 20 deal baru dicek 28 Nov 2026 ~01:00 WITA)
+## harga + 20 deal baru dicek 28 Nov 2026 ~00:30 WITA)
 | Produk | Toko | Sale | Was | % | Verdict | Sumber |
 |---|---|---|---|---|---|---|
 | Apple AirPods Pro 3 | Amazon | $149 | $249 | 40 | TRUE LOW | The Verge · 9to5Mac |
@@ -78,7 +78,7 @@ gambar, tanpa network request. `index.html` (shell) / `style.css` (tampilan) / `
 
 ⚠ = flag INFLATED WAS (lihat seksi Fake-Sale Audit di situs). Total saving $10.886,01,
 rata-rata diskon 36,7%, 18 all-time low — dihitung node dari 41 pasangan sale/was (bukan
-angka ketik tangan). Verifikasi nama sebelum build (28 Nov ~01:05 WITA): "MacBook Neo"
+angka ketik tangan). Verifikasi nama sebelum build (28 Nov ~00:25 WITA): "MacBook Neo"
 NYATA (9to5Toys: 256GB $599 Reg. $699, 512GB $699 Reg. $799); "Amazon Echo Time" NYATA
 (9to5Toys main event: $100 Reg. $200, all-time low); "iPad mini A17 Pro 11 inch" SALAH
 ukuran — iPad mini 7 layarnya 8,3 inch, nama diperbaiki jadi "Apple iPad mini 7 (A17 Pro)
@@ -86,7 +86,7 @@ ukuran — iPad mini 7 layarnya 8,3 inch, nama diperbaiki jadi "Apple iPad mini 
 
 Catatan kejujuran: harga-harga di atas dibaca dari sumber bernama di atas pada tanggal
 cek masing-masing (23–28 Nov), dan 3 nama mencurigakan diverifikasi ulang lewat pencarian
-web sesi ini 28 Nov ~01:05 WITA. Link toko di situs = pencarian toko untuk produk persis
+web sesi ini 28 Nov ~00:25 WITA. Link toko di situs = pencarian toko untuk produk persis
 itu (pola kanonik amazon.com/s?k=, bestbuy.com/site/searchpage.jsp?st=,
 walmart.com/search?q=) — BUKAN deep-link produk, karena tidak ada sesi browser live
 untuk menangkap URL produk. Link membuka daftar produk yang cocok di toko itu.
