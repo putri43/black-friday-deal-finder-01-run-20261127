@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScope — Black Friday Deal Finder 2026</title>
+<meta name="description" content="21 real Black Friday deals, checked 27 Nov 2026. Same product compared across Amazon, Best Buy and Walmart — best deal first.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div class="brand"><span class="logo">◆</span> DealScope <span class="tag">BLACK FRIDAY 2026</span></div>
+    <p class="sub">21 real deals, checked today — <strong>27 Nov 2026, 14:30 WITA</strong>. Every price read at the
+    named store or a deals source naming the store. Prices move hourly on Black Friday: confirm at checkout.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="view-list">
+    <section class="compare-strip" aria-label="Same product compared across stores">
+      <h2>Same product, compared across stores</h2>
+      <div class="strip-row">
+        <div><strong>Apple AirPods Pro 3</strong> <span class="muted">was $249</span></div>
+        <div class="strip-prices"><span>Amazon <b>$149</b> ★</span><span>Walmart <b>$149</b> ★</span><span>Best Buy <b>$149.99</b></span></div>
+        <a href="#/compare">Compare all stores →</a>
+      </div>
+      <div class="strip-row">
+        <div><strong>Apple Watch SE 3 (40mm)</strong> <span class="muted">was $249</span></div>
+        <div class="strip-prices"><span>Amazon <b>$179</b> ★</span><span>Walmart <b>$179</b> ★</span></div>
+        <a href="#/compare">Compare all stores →</a>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Search and filters">
+      <input id="q" type="search" placeholder="Search a product or store…" aria-label="Search deals">
+      <div id="chips" class="chips"></div>
+      <div class="selects">
+        <select id="storeSel" aria-label="Filter by store"></select>
+        <select id="minSel" aria-label="Filter by discount"></select>
+        <select id="sortSel" aria-label="Sort deals"></select>
+      </div>
+      <p id="count" class="count" aria-live="polite"></p>
+    </section>
+
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section id="view-compare" hidden></section>
+
+  <footer class="method">
+    <h2>How we check a deal</h2>
+    <p>Every price on this page was read on <strong>27 Nov 2026</strong> from the store named on the
+    card, or from a deals source that names that store (9to5Mac, The Verge, Digital Trends,
+    HotHardware, Slickdeals, AppleInsider, iddeya.com, That Shopping Chick, TrendThread diary).
+    The check time and source sit on every card.</p>
+    <p><strong>TRUE LOW</strong> means a record or all-time low, with the evidence on the card.
+    <strong>STRONG</strong> means a big cut that is not a record low. <strong>TODAY ONLY</strong> means a
+    one-day, in-store offer. A discount off an inflated list price is not a deal — the verdict
+    says so when the evidence is thin.</p>
+    <p class="fine">DealScope is an independent finder, not affiliated with Amazon, Best Buy or Walmart.
+    Store links open the store's search for that exact product. Prices change fast on Black Friday —
+    the price at checkout is the price that counts.</p>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
